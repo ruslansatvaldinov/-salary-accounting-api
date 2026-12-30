@@ -1,0 +1,20 @@
+# Local environment
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.idea/
+.vscode/
+
+# Go binaries and test output
+/bin/
+/server
+*.exe
+*.test
+coverage.out
+
+# Temporary files and logs
+/tmp/
+*.log
+__pycache__/
